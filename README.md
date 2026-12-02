@@ -13,12 +13,12 @@ Seven prayer letters of obedience, dying to sin, resurrection, and the Shepherd.
 7. The Lord Is My Shepherd
 
 # Published
-GitHub: https://github.com/KJC-DNN/Album132_Die_to_Live/releases/tag/132.0.0
-Archive: album-132-die-to-live-main-cover
-Zenodo: https://doi.org/10.5281/zenodo.24741305
+1. GitHub: https://github.com/KJC-DNN/Album132_Die_to_Live/releases/tag/132.0.0
+2. Archive: album-132-die-to-live-main-cover
+3. Zenodo: https://doi.org/10.5281/zenodo.24741305
 
 # Instrumental
 ## Published
-GitHub: https://github.com/KJC-DNN/Album132_Instrumentals_Die_to_Live/releases/tag/132.0.0
-Archive: album-132-instrumentals-die-to-live-cover
-Zenodo: https://doi.org/10.5281/zenodo.24741077
+1. GitHub: https://github.com/KJC-DNN/Album132_Instrumentals_Die_to_Live/releases/tag/132.0.0
+2. Archive: album-132-instrumentals-die-to-live-cover
+3. Zenodo: https://doi.org/10.5281/zenodo.24741077
